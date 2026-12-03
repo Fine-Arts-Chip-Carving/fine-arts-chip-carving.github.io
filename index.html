@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fine Arts Chip Carving</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><header><div class="wrap"><a class="brand" href="index.html">Fine Arts Chip Carving</a><nav aria-label="Main"><a href="index.html" aria-current=page>Home</a><a href="gallery.html">Gallery</a><a href="videos.html">Videos</a><a href="about.html">About</a></nav></div></header>
+<main class="wrap"><div class="hero"><div><h1>Fine Arts Chip Carving</h1><p>A collection of hand-carved wood.</p><p><a href="gallery.html">See the gallery</a></p></div><img src="images/carving-016.jpg" alt="Square trivet carved with Celtic knots in a circle"></div><h2>Favorites</h2><div class="grid"><figure><button type="button" data-full="images/carving-003.jpg" data-caption="Ampersand Cheese Board: Finished"><img src="images/carving-003-small.jpg" alt="Finished ampersand cheese board with a deeper color" loading="lazy"></button><figcaption>Ampersand Cheese Board</figcaption></figure><figure><button type="button" data-full="images/carving-008.jpg" data-caption="Cross and Crown Plaque: Finished"><img src="images/carving-008-small.jpg" alt="Finished cross and crown plaque with warm wood grain" loading="lazy"></button><figcaption>Cross and Crown Plaque</figcaption></figure><figure><button type="button" data-full="images/carving-012.jpg" data-caption="Birds and Pine Cones Box: Carved lid"><img src="images/carving-012-small.jpg" alt="Box lid carved with two birds on a branch" loading="lazy"></button><figcaption>Birds and Pine Cones Box</figcaption></figure></div></main>
+<footer><div class="wrap">Fine Arts Chip Carving</div></footer><dialog id="viewer" aria-label="Larger photo"><button type="button">Close</button><img alt=""><p></p></dialog>
+<script>
+const v=document.getElementById('viewer');
+document.querySelectorAll('[data-full]').forEach(b=>b.onclick=()=>{
+  const i=v.querySelector('img');i.src=b.dataset.full;i.alt=b.querySelector('img').alt;
+  v.querySelector('p').textContent=b.dataset.caption;v.showModal();});
+v.querySelector('button').onclick=()=>v.close();
+v.onclick=e=>{if(e.target===v)v.close();};
+</script></body></html>

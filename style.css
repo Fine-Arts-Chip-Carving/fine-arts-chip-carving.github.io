@@ -1,0 +1,33 @@
+
+:root{--bg:#e9d9cb;--ink:#20352c;--soft:#4b5a50;--accent:#7a3b1d;--line:#c9b29e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.1rem/1.65 Georgia,'Times New Roman',serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;align-items:baseline;padding-top:32px;padding-bottom:32px}
+.brand{font-size:1.45rem;font-weight:bold;text-decoration:none;color:inherit}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px}
+a{color:var(--accent)}
+nav a{color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:.2em 0 .5em}
+h2{margin:2.5em 0 .8em}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
+.hero img{width:100%;height:auto;max-height:72vh;object-fit:contain;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(270px,100%),1fr));gap:36px 28px}
+figure{margin:0}
+.grid button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.grid img{display:block;width:100%;aspect-ratio:1;object-fit:contain}
+figcaption{padding-top:10px;line-height:1.4}
+figcaption span{display:block;color:var(--soft);font-size:.95rem}
+.clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:32px}
+iframe{width:100%;aspect-ratio:16/9;border:0}
+video{max-width:100%;max-height:75vh}
+.text{max-width:38em}
+dialog{border:0;padding:16px;background:var(--bg);color:var(--ink);max-width:96vw;max-height:96vh}
+dialog::backdrop{background:rgba(20,30,25,.85)}
+dialog img{display:block;max-width:100%;max-height:78vh;margin:auto}
+dialog button{float:right;font:inherit;background:none;border:1px solid var(--line);padding:4px 14px;cursor:pointer;margin:0 0 10px}
+dialog p{margin:10px 0 0}
+footer{margin-top:80px;border-top:1px solid var(--line);padding:24px 0;color:var(--soft);font-size:.95rem}
+@media(max-width:720px){.hero{grid-template-columns:1fr;gap:20px}}
