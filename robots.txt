@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fine-arts-chip-carving.github.io/sitemap.xml
